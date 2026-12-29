@@ -91,6 +91,7 @@ If you’re more into listening, here’s a list of podcasts worth checking out:
 - [deliriusz](https://x.com/deliriusz_eth) | [YouTube](https://www.youtube.com/@deliriusz)
 - [bountyhunt3rz](https://x.com/bountyhunt3rz) | [Podcasts](https://zencastr.com/bountyhunt3rz-life-on-the-blockchain)
 
+- [Hackerbane Public Audit Reports & Research](https://hackerbane.com/reports) - Commit-pinned security audit reports (go-ethereum, reth, Bitcoin Core, ZeroDev Bastion, oksolc, ForeverMoney) and practical guides on remediation verification and smart contract auditing.
 ## CTFs
 
 Honestly, there’s not too much to say here. Some people absolutely love CTFs, I felt, especially those coming from Web2 security. Personally, I’m not a huge CTF guy, but I did go through [Ethernaut](https://ethernaut.openzeppelin.com/) and [Damn Vulnerable DeFi](https://www.damnvulnerabledefi.xyz/) when I was starting, and it was pretty fun. So if you’re into challenges, give them a try. They’re a great way to get hands-on experience. But the most important part comes in the next chapter.
